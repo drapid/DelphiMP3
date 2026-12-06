@@ -1,0 +1,8 @@
+Delphi MPEG
+http://delphimpeg.sourceforge.net/
+
+Based on "maplay" 1.2 - Copyright (c) 1993, 1994 Tobias Bading
+Delphi port Copyright (c) 2002-2003 Joachim Bauch
+
+Thanks:
+Tomas Nedbal - Modifications to load from Streams
